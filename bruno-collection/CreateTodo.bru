@@ -1,0 +1,23 @@
+meta {
+  name: CreateTodo
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/api/todos
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Buy groceries",
+    "description": "Milk, bread, fruits"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

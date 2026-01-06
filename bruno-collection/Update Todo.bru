@@ -1,0 +1,24 @@
+meta {
+  name: Update Todo
+  type: http
+  seq: 6
+}
+
+put {
+  url: http://localhost:8080/api/todos/6
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Buy groceries and vegetables",
+    "description": "Milk, bread, fruits, onions, tomatoes",
+    "completed": true
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

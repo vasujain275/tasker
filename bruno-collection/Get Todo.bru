@@ -1,0 +1,23 @@
+meta {
+  name: Get Todo
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:8080/api/todos
+  body: none
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Buy groceries",
+    "description": "Milk, bread, fruits"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
